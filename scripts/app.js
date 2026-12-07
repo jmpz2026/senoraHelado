@@ -50,6 +50,15 @@ function precargar(lista) {
   img.src = lista[0];
 }
 
+/* canción según la URL: ?cancion=tektik | monlaferte | trompeta (sin parámetro o desconocido: tektik) */
+const CANCIONES = {
+  tektik: 'sounds/musicTekTik.mp3',
+  monlaferte: 'sounds/musicMonLaferte.mp3',
+  trompeta: 'sounds/musicTrompeta.mp3',
+};
+const pedida = (new URLSearchParams(location.search).get('cancion') || '').toLowerCase();
+musica.src = CANCIONES[pedida] || CANCIONES.tektik;
+
 /* primero la música, después las fotos en orden de aparición */
 musica.preload = 'auto';
 musica.load();
