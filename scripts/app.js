@@ -147,7 +147,7 @@ function escapar() {
 
   if (esquives === 8 && !avisando) {
     avisando = true;
-    texto.textContent = 'Eso no se hacee';
+    texto.textContent = 'A tu edad se descansa mucho';
   }
 }
 
